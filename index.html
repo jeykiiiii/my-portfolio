@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jacob Lagmay Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <!-- Hidden checkbox for welcome screen -->
+  <input type="checkbox" id="enter-btn">
+
+  <!-- Welcome Screen -->
+  <div class="welcome-screen">
+    <h1>Welcome to My Portfolio!</h1>
+    <label for="enter-btn" class="enter-button">Press OK to Enter</label>
+  </div>
+
+  <!-- Dark/Light Mode Toggle -->
+  <input type="checkbox" id="mode-switch" class="mode-switch" />
+  <label for="mode-switch" class="mode-label">
+    <span class="light-text">🌙 Dark Mode</span>
+    <span class="dark-text">☀️ Light Mode</span>
+  </label>
+
+  <!-- Main Portfolio Container -->
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <h1>My Portfolio</h1>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Profile Section -->
+    <section id="about" class="profile-section">
+      <div class="profile-card">
+        <img src="images/mypfp.png" alt="Jacob Lagmay" class="profile-pic">
+        <h2>Jacob Lagmay</h2>
+        <p>
+Hello! I'm Jacob, a passionate web developer learning HTML and CSS. I enjoy creating sleek, modern websites that are both functional and visually appealing.I love experimenting with colors, layouts, and interactive elements to make each project unique.When I'm not coding, I enjoy exploring new design trends, learning about web technologies, and improving my skills every day.My goal is to build websites that not only look great but also provide a smooth and enjoyable experience for users.
+        </p>
+
+        <!-- Personal Info -->
+        <div class="info-section">
+          <h3>Personal Info</h3>
+          <ul class="personal-info">
+            <li><strong>Location:</strong> Sison, Pangasinan</li>
+            <li><strong>Birthday:</strong> August 18, 2006</li>
+            <li><strong>Age:</strong> Nineteen yrs. old (19)</li>
+            <li><strong>Email:</strong> <a href="mailto:jacoblagmay61@gmail.com">jacoblagmay61@gmail.com</a></li>
+          </ul>
+        </div>
+
+        <!-- Social Links -->
+        <div class="social-section">
+          <h3>Connect with Me</h3>
+          <div class="social-links">
+            <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+            <a href="https://www.instagram.com/its_jeykiii" target="_blank">Instagram</a>
+            <a href="https://www.tiktok.com/@han_eulz" target="_blank">TikTok</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+      <p>© 2025 Jacob Lagmay | All Rights Reserved</p>
+    </footer>
+  </div>
+
+</body>
+</html>
